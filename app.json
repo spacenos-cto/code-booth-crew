@@ -1,0 +1,20 @@
+{
+  "name": "code-booth",
+  "version": "0.1.0",
+  "displayName": "Code Booth",
+  "description": "India's STD/PCO booth, revived for blind developers: speak a 'done' rule, it becomes a locked test, and the Crew agent's code counts only if it passes. Keypad-first, screen-free.",
+  "author": "Code Booth contributors",
+  "license": "MIT",
+  "tags": ["accessibility", "voice", "blind", "testing", "kiroween"],
+  "repo": "https://github.com/spacenos-cto/code-booth-crew",
+  "agents": ["agents/booth-operator.json"],
+  "skills": ["skills/speak-the-rule"],
+  "ui": {
+    "entry": "ui/dist/index.mjs",
+    "pages": [{ "route": "/apps/code-booth", "label": "Code Booth", "icon": "Phone" }]
+  },
+  "permissions": {
+    "api": ["/api/status"],
+    "events": ["notification"]
+  }
+}
